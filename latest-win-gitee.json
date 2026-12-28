@@ -1,14 +1,14 @@
 {
-  "version": "1.19.3",
-  "date": "2026-11-17",
+  "version": "1.19.4",
+  "date": "2026-12-28",
   "notes": [
-    "更新页改为一键更新：打开设置→更新自动检查，发现新版本直接一键下载/校验/替换/重启",
-    "更新页直接展示本次更新内容（清单 notes）",
-    "内置默认更新源（Gitee），一般无需填写更新地址",
-    "含 Windows 闪黑框修复、识别范围可先勾选修复",
-    "功能与 1.19.0 一致：证件识别、写死归位规则、多车牌主体修复、瘦身 Windows 包"
+    "修复：识别范围严格生效——未勾选类型的车辆、未匹配台账的照片/视频一律保留原文件（不再复制到人工处理/复核）",
+    "修复：纯保养台账/文件夹不再出现 市场处置 等其他文件夹；保养车只放基础三件套+证件，其余照片保留原文件",
+    "修复：诊断屏照仅在该车确有市场处置业务时才进市场处置",
+    "Excel「已跳过」新增跳过原因列",
+    "功能同 1.19.3：一键更新页、Windows 不闪黑框、证件识别、写死归位规则、多车牌主体修复、瘦身 Windows 包"
   ],
   "force": false,
-  "url": "https://gitee.com/black-mi/hongqi-archiver-update/releases/download/v1.19.3/hongqi-archiver-1.19.3-windows-x64.zip",
-  "sha256": "c9b5f30b1967b220c9e3ff846c217bb058b3515f6f6e6a19640ad3059e3981bf"
+  "url": "https://gitee.com/black-mi/hongqi-archiver-update/releases/download/v1.19.4/hongqi-archiver-1.19.4-windows-x64.zip",
+  "sha256": "113ce9beeca6d0e9b4eee080ae7e9ee7a0c9027152d05958ad775446368a75b5"
 }
